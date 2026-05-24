@@ -7,7 +7,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "ata-validator": "^0.17.1"
+    "ata-validator": "^0.17.2"
   },
   "devDependencies": {
     "tsx": "^4.16.0",
